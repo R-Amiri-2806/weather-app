@@ -26,4 +26,4 @@ This app allows users to search weather conditions by city name or use their cur
 
 ## 🌐 Demo (Live Preview)
 
-Click here to see demo
+Click [here](https://r-amiri-2806.github.io/weather-app/) to see demo
